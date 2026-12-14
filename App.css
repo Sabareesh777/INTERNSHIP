@@ -1,0 +1,169 @@
+* {
+  box-sizing: border-box;
+}
+
+.app {
+  max-width: 1100px;
+  margin: auto;
+  padding: 30px;
+}
+
+.app > h1 {
+  text-align: center;
+}
+
+section {
+  margin: 40px 0;
+  padding: 25px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+}
+
+section > h2 {
+  margin-bottom: 25px;
+}
+
+.product-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.product-card {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+}
+
+.in-stock {
+  background-color: #d1fae5;
+  color: green;
+  padding: 6px 12px;
+  border-radius: 5px;
+}
+
+.out-of-stock {
+  background-color: #fee2e2;
+  color: red;
+  padding: 6px 12px;
+  border-radius: 5px;
+}
+
+
+.skill-input {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.skill-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skill-tag {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #e0e7ff;
+  color: #3730a3;
+  padding: 8px 12px;
+  border-radius: 20px;
+}
+
+.skill-tag button {
+  border: none;
+  background: transparent;
+  color: red;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+
+.counter {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.name-input {
+  margin-top: 20px;
+}
+
+
+.stopwatch {
+  text-align: center;
+  padding: 20px;
+}
+
+.stopwatch h1 {
+  font-size: 45px;
+  font-family: monospace;
+}
+
+
+.user-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.user-card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.user-card h3 {
+  color: #4338ca;
+}
+
+.error {
+  color: red;
+}
+
+
+input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  max-width: 100%;
+}
+
+button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  background: #4338ca;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #3730a3;
+}
+
+@media (max-width: 600px) {
+
+  .app {
+    padding: 15px;
+  }
+
+  .product-container,
+  .user-container {
+    grid-template-columns: 1fr;
+  }
+
+  .skill-input {
+    flex-direction: column;
+  }
+
+  .counter {
+    flex-wrap: wrap;
+  }
+
+}
